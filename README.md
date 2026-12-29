@@ -150,6 +150,10 @@ Press **Uninstall** at the bottom of Hearth's Settings. Hearth asks if you're su
 
 Look through the [issues](https://github.com/lhendo/hearth/issues) or open a new one. **Never post an invite or an access key there.** Anyone who sees it could open your worlds.
 
+## Leave a tip
+
+Hearth is free, and it stays that way. If you like it, you can [leave a tip on Ko-fi](https://ko-fi.com/hearthapp). It's completely optional and unlocks nothing.
+
 ## Licence
 
 Hearth is free to download and use, but it isn't open source: its code isn't on this page, and you may not sell Hearth, copy its code, or offer it for download somewhere else. The files GitHub calls "Source code" next to a release hold only the texts and pictures of this page. Hearth comes without any warranty, and you use it at your own discretion and risk. The [licence](LICENSE.txt) has the details, and by downloading, installing or using Hearth you agree to it. The free software inside Hearth is listed in [THIRD-PARTY.md](THIRD-PARTY.md), each with its own licence.
