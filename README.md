@@ -128,7 +128,7 @@ The host's PC runs the server and the host's own game at the same time, so how w
 
 1. [Download `Hearth-Setup.exe`](https://github.com/lhendo/hearth/releases/latest/download/Hearth-Setup.exe) and open it.
 2. Windows may ask first, because Hearth is new and it doesn't know it yet. To continue, press **More info**, then **Run anyway**. As with any program, whether you do that is your own choice and at your own risk.
-3. Got an invite? Copy the whole message, open Hearth and press **Join**. Otherwise start your own group.
+3. Got an invite? Copy the code in it, open Hearth and press **Join**. Otherwise start your own group.
 
 If Windows says that Smart App Control blocked it, Hearth can't be installed on that PC yet. Please don't switch Smart App Control off just for Hearth.
 
