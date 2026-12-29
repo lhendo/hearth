@@ -1,0 +1,18 @@
+Hearth licence
+
+Copyright (c) 2026 the makers of Hearth. All rights reserved.
+
+You may download, install and use Hearth free of charge, on as many of your PCs as you like.
+
+You may not:
+- sell Hearth or charge for access to it,
+- share changed copies of Hearth, or offer it for download somewhere else. Please link to the official download page instead,
+- present Hearth, its name or its logo as your own.
+
+The worlds, modpacks and other files you use with Hearth stay yours, or belong to whoever made them.
+
+Hearth contains free software by others, listed in THIRD-PARTY.md. Those parts are under their own licences, and nothing here limits the rights those licences give you.
+
+Hearth is provided "as is", without warranty of any kind. As far as the law allows, its makers are not liable for any damage that comes from using it. Keep your own backups of worlds that matter to you.
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. You need your own copy of Minecraft, and Minecraft's own terms apply to it.
