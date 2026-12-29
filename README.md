@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lhendo/hearth/releases/latest/download/Hearth-Setup.exe"><img src="images/download.png" width="260" alt="Download for Windows" /></a><br />
+  <a href="https://github.com/lhendo/hearth/releases/latest/download/Hearth-Setup.exe"><img src="images/download.png" width="260" alt="Download for Windows" /></a>&nbsp;&nbsp;<a href="https://ko-fi.com/hearthapp"><img src="images/tip.png" width="213" alt="Leave a tip on Ko-fi" /></a><br />
   <sub>Free, for 64-bit Windows 10 and 11. By downloading you accept the <a href="LICENSE.txt">licence</a>.</sub>
 </p>
 
