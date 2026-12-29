@@ -1,6 +1,16 @@
 Hearth licence
+Version of 29 December 2026
 
 Copyright (c) 2026 the makers of Hearth. All rights reserved.
+"The makers" are the people who publish Hearth on its official download page, and everyone who helped them build it.
+
+
+1. Agreeing to this licence
+
+By downloading, installing or using Hearth, you agree to this licence. If you don't agree with it, please don't use Hearth. If you are too young to agree to it yourself where you live, a parent or guardian has to agree for you.
+
+
+2. What you may do
 
 You may download, install and use Hearth free of charge, on as many of your PCs as you like.
 
@@ -11,8 +21,49 @@ You may not:
 
 The worlds, modpacks and other files you use with Hearth stay yours, or belong to whoever made them.
 
+
+3. How Hearth works
+
+Hearth has no game servers. A shared world runs on the PC of the player who hosts it at that moment, and the other players connect directly to that PC. If a direct connection isn't possible, a relay run by others passes the encrypted traffic along. So:
+- how well a world runs depends on the host's PC and internet connection, and on the connections of the players,
+- the host and the players can see each other's internet (IP) address,
+- the world is saved in a GitHub repository that belongs to a member of the group, not to the makers.
+
+Minecraft, mods, modpacks, launchers, GitHub and the other sites Hearth works with are made and run by others. Their own terms apply, and the makers of Hearth are not responsible for them.
+
+
+4. Your choices
+
+Installing and using Hearth is your own decision, at your own discretion and at your own risk. That includes continuing past a message from Windows or other security software, hosting on your PC, choosing mods and modpacks, changing settings, and deciding who you invite and whose worlds you join.
+
+You are responsible for your own PC, accounts, internet connection and any costs they cause, for following the rules of the games and services you use, and for keeping your own backups of worlds that matter to you.
+
+
+5. No warranty
+
+Hearth is free and is provided "as is" and "as available", without warranty of any kind, express or implied. That includes any warranty of merchantability, fitness for a particular purpose, title and non-infringement. The makers don't promise that Hearth works without errors or interruptions, that it works with a certain PC, network, mod or version of Minecraft, that worlds or other data are never lost, or that Hearth, updates or help will stay available.
+
+
+6. Limit of liability
+
+As far as the law allows, the makers are not liable for any loss or damage of any kind that comes from Hearth, from using it or from not being able to use it. This applies whether the loss is direct, indirect, incidental, special or consequential, whatever the legal basis (contract, negligence or other tort, or anything else), and even if somebody knew that it could happen.
+
+That includes lost or damaged worlds, files or data, problems with a PC, an account or a network, lost time or income, costs, and anything done by other players, mods, or the services of others.
+
+
+7. What this licence doesn't change
+
+Some rights can't be limited by a licence, for example certain consumer rights, or liability for harm that somebody causes on purpose. Nothing here takes those away. If a part of this licence isn't valid where you live, it applies as far as the law allows, and the rest stays valid.
+
+
+8. When it ends
+
+Your right to use Hearth ends if you break this licence. You can also end it at any time by removing Hearth. Sections 4 to 7 still apply afterwards. Every version of Hearth comes with the licence that applies to it.
+
+
+9. Software by others
+
 Hearth contains free software by others, listed in THIRD-PARTY.md. Those parts are under their own licences, and nothing here limits the rights those licences give you.
 
-Hearth is provided "as is", without warranty of any kind. As far as the law allows, its makers are not liable for any damage that comes from using it. Keep your own backups of worlds that matter to you.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. You need your own copy of Minecraft, and Minecraft's own terms apply to it.
