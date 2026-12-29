@@ -15,6 +15,10 @@
   <sub>Free, for 64-bit Windows 10 and 11. By downloading you accept the <a href="LICENSE.txt">licence</a>.</sub>
 </p>
 
+<p align="center">
+  Official website: <a href="https://officialhearth.netlify.app/"><b>officialhearth.netlify.app</b></a>
+</p>
+
 <br />
 
 ## 24/7 multiplayer, without paying for a server
