@@ -100,7 +100,7 @@ The host's PC runs the server and the host's own game at the same time, so how w
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="images/groups.webp" alt="Your groups, each with its own campfire" /><br /><b>Your groups.</b> A burning fire means somebody is playing.</td>
+    <td width="50%" valign="top"><img src="images/groups.webp" alt="Your groups, each with its own campfire" /><br /><b>Your groups.</b> A burning fire means somebody is playing, and the sky follows the time on your PC.</td>
     <td width="50%" valign="top"><img src="images/hosting.webp" alt="A world you are hosting, with four players around the fire" /><br /><b>Hosting a world.</b> Who's online, and how your PC is doing.</td>
   </tr>
   <tr>
@@ -133,6 +133,14 @@ If Windows says that Smart App Control blocked it, Hearth can't be installed on 
 Hearth updates itself from this page. You can switch that off under **Settings > Updates** and decide each time. It only installs versions that carry Hearth's own signature.
 
 Only the newest version is offered here. Older ones are taken down, because they may have problems that are already fixed.
+
+## Uninstalling
+
+Press **Uninstall** at the bottom of Hearth's Settings. Hearth asks if you're sure and tells you what happens to your things:
+
+- Worlds in your groups stay, and your friends can keep playing.
+- Your launchers, modpacks and single player worlds stay.
+- Hearth's own files stay on your PC, so you can install it again and carry on. Tick the box if you want them gone too. Hearth warns you before that would delete the last copy of a world.
 
 ## Questions and problems
 
