@@ -2,11 +2,12 @@
   <img src="images/hearth.gif" width="880" alt="Hearth: five friends around a burning campfire at night" />
 </p>
 
-<h3 align="center">Play Minecraft with friends, without renting a server</h3>
+<h3 align="center">A forever world with friends, free and ready 24/7</h3>
 
 <p align="center">
-  The first of you to press Play hosts: the world runs on their PC, and everyone else connects directly to it.<br />
-  Afterwards it's saved for the whole group, so somebody else can host tomorrow.
+  Whenever one of you wants to play, you can. Friends already on? Join them.<br />
+  Nobody on? Press Play, and the world runs on your PC for everyone who joins.<br />
+  No server to rent, nothing to pay each month.
 </p>
 
 <p align="center">
@@ -15,6 +16,38 @@
 </p>
 
 <br />
+
+## 24/7 multiplayer, without paying for a server
+
+People rent a server so that their world is always there. With Hearth it is, for free, because any of you can start it.
+
+<p align="center">
+  <img src="images/one-day.png" width="880" alt="One day in one world. 1 am: Kestrel_9 can't sleep and hosts alone. 7 am: JuniperAsh plays before work. 1 pm: MossyTom hosts and Kestrel_9 joins. 7 pm: Pinewick hosts and three friends join. In between, the world is saved and ready for whoever comes next." />
+</p>
+
+<table>
+  <tr>
+    <td width="60" align="center"><img src="images/icons/clock.svg" width="30" alt="" /></td>
+    <td><b>Ready 24/7.</b> At any hour, the world is one button away for everyone in the group. If somebody's on, you join. If not, you start it yourself. Nobody has to wait for the one friend who owns the server.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/icons/free.svg" width="30" alt="" /></td>
+    <td><b>No monthly bill.</b> A rented server costs money every month, also when nobody plays. Hearth is free, so there's nothing to split, nothing to cancel, and no date when the world gets switched off.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/icons/mods.svg" width="30" alt="" /></td>
+    <td><b>Any modpack.</b> Plain Minecraft, a handful of mods, or a giant like GregTech: New Horizons. Friends get the whole pack with one button, with exactly the mods the world needs.</td>
+  </tr>
+</table>
+
+### Good for
+
+- **Your forever world.** Play every night for two weeks, take a break for two months, and come back to it just as you left it. No bill came in the meantime.
+- **A modpack that takes a year.** Go at your own pace. It costs the same as a weekend: nothing.
+- **Friends with different hours.** One plays before work, one after midnight, one in another time zone. It's the same world for all of you.
+- **More than one world.** Keep the old one, start a new pack next to it, and go back whenever you like.
+
+<sub>"Ready 24/7" means any of you can open the world at any time. While nobody plays, it doesn't run: it's saved and waits, so crops and machines stand still until the next one presses Play. That's why it can be free.</sub>
 
 ## How it works
 
@@ -78,16 +111,12 @@ The host's PC runs the server and the host's own game at the same time, so how w
 
 <table>
   <tr>
-    <td width="60" align="center"><img src="images/icons/mods.svg" width="30" alt="" /></td>
-    <td><b>Any world or modpack.</b> Plain Minecraft, a modpack, or a server folder you already have.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/icons/backup.svg" width="30" alt="" /></td>
+    <td width="60" align="center"><img src="images/icons/backup.svg" width="30" alt="" /></td>
     <td><b>Backups you can go back to.</b> Hearth keeps older saves of every world, encrypted, in storage that belongs to your group.</td>
   </tr>
   <tr>
-    <td align="center"><img src="images/icons/free.svg" width="30" alt="" /></td>
-    <td><b>Free.</b> No paid plan and no ads. You only need your own copy of Minecraft, and one person per group needs a free GitHub account.</td>
+    <td align="center"><img src="images/icons/host.svg" width="30" alt="" /></td>
+    <td><b>What you need.</b> Windows 10 or 11 and your own copy of Minecraft: Java Edition. One person per group needs a free GitHub account. There's no paid plan and there are no ads.</td>
   </tr>
 </table>
 
@@ -111,6 +140,6 @@ Look through the [issues](https://github.com/lhendo/hearth/issues) or open a new
 
 ## Licence
 
-Hearth is free to download and use, but it isn't open source. It comes without any warranty, and you use it at your own discretion and risk. The [licence](LICENSE.txt) has the details, and by downloading, installing or using Hearth you agree to it. The free software inside Hearth is listed in [THIRD-PARTY.md](THIRD-PARTY.md), each with its own licence.
+Hearth is free to download and use, but it isn't open source: its code isn't on this page, and you may not sell Hearth, copy its code, or offer it for download somewhere else. The files GitHub calls "Source code" next to a release hold only the texts and pictures of this page. Hearth comes without any warranty, and you use it at your own discretion and risk. The [licence](LICENSE.txt) has the details, and by downloading, installing or using Hearth you agree to it. The free software inside Hearth is listed in [THIRD-PARTY.md](THIRD-PARTY.md), each with its own licence.
 
 <sub>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</sub>

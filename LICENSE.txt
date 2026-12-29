@@ -17,6 +17,7 @@ You may download, install and use Hearth free of charge, on as many of your PCs 
 You may not:
 - sell Hearth or charge for access to it,
 - share changed copies of Hearth, or offer it for download somewhere else. Please link to the official download page instead,
+- take Hearth apart to copy its code, or use its code or design in another program, unless the law where you live allows it,
 - present Hearth, its name or its logo as your own.
 
 The worlds, modpacks and other files you use with Hearth stay yours, or belong to whoever made them.
