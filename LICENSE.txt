@@ -30,7 +30,7 @@ Hearth has no game servers. A shared world runs on the PC of the player who host
 - the host and the players can see each other's internet (IP) address,
 - the world is saved in a GitHub repository that belongs to a member of the group, not to the makers.
 
-Minecraft, mods, modpacks, launchers, GitHub and the other sites Hearth works with are made and run by others. Their own terms apply, and the makers of Hearth are not responsible for them.
+Minecraft, Terraria, tModLoader, Factorio, Steam, mods, modpacks, launchers, GitHub and the other sites Hearth works with are made and run by others. Their own terms apply, and the makers of Hearth are not responsible for them.
 
 
 4. Your choices
@@ -68,3 +68,5 @@ Hearth contains free software by others, listed in THIRD-PARTY.md. Those parts a
 
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. You need your own copy of Minecraft, and Minecraft's own terms apply to it.
+
+Not an official Terraria, tModLoader or Factorio product either. Terraria belongs to Re-Logic, tModLoader to its team, and Factorio to Wube Software. None of them made or approved Hearth. You need your own copy of a game to play it, and its own terms apply.

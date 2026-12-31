@@ -1,6 +1,6 @@
 # Software inside Hearth
 
-Hearth ships these free components. Their licence texts follow the table. Minecraft, Java, mod loaders and modpacks are not included: the app fetches them from their official sites when a world needs them.
+Hearth ships these free components. Their licence texts follow the table. Minecraft, Java, mod loaders and modpacks are not included: the app fetches them from their official sites when a world needs them. No game's artwork is included either. Logos and characters come from the player's own installed games, or from Steam.
 
 | Component | Version | Licence | What it does |
 |---|---|---|---|

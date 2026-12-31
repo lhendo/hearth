@@ -12,4 +12,4 @@ about: Tell us what happened
 
 
 **Hearth version** (Settings > Updates):
-**Minecraft version or modpack:**
+**Game** (Minecraft, Terraria or Factorio), and its version or modpack:
